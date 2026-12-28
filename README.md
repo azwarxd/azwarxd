@@ -4,15 +4,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=PRESS+START+TO+CODE;LEVELING+UP+EVERY+DAY;NEW+QUEST%3A+BUILD+SOMETHING+COOL" alt="Typing SVG" />
 
+## 🐍 Player Profile
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/azwarxd/azwarxd/output/github-contribution-grid-snake-dark.svg)
+
 </div>
-
-## 🎮 Player Profile
-
-```text
-╔══════════════════════════════════════╗
-║  NAME   : Azwar                      ║
-║  CLASS  : Web Developer              ║
-║  LEVEL  : 3A                         ║
-║  GUILD  : Universitas Subang         ║
-║  STATUS : Online 🟢                  ║
-╚══════════════════════════════════════╝
