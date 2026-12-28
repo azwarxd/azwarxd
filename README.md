@@ -6,7 +6,6 @@
 
 </div>
 
-## 🐍 Player Profile
 
 <div align="center">
 
