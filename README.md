@@ -22,10 +22,10 @@
 
 ## ⚔️ Quest Log
 
-- [x] Main Quest: Belajar HTML, CSS, JavaScript
-- [x] Side Quest: Bikin aplikasi Android pake Kotlin Compose
-- [ ] Boss Fight: Bikin project fullstack pertama
-- [ ] Secret Quest: ???
+- [x] **Main Quest:** Learn HTML, CSS & JavaScript
+- [x] **Side Quest:** Build an Android app with Kotlin Compose
+- [ ] **Boss Fight:** Build my first fullstack project
+- [ ] **Secret Quest:** ???
 
 ## 📊 Player Stats
 
