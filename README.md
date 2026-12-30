@@ -20,12 +20,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-## ⚔️ Quest Log
-
-- [x] **Main Quest:** Learn HTML, CSS & JavaScript
-- [x] **Side Quest:** Build an Android app with Kotlin Compose
-- [ ] **Boss Fight:** Build my first fullstack project
-- [ ] **Secret Quest:** ???
 
 ## 📊 Player Stats
 
