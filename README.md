@@ -21,14 +21,6 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 
-## 📊 Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=azwarxd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29" height="170"/>
-<img src="https://streak-stats.demolab.com/?user=azwarxd&theme=tokyonight&hide_border=true&background=0f0c29" height="170"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=azwarxd&theme=tokyonight&no-frame=true&no-bg=true&column=4" />
 
 </div>
 
